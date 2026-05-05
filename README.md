@@ -53,8 +53,8 @@ POST /tasks
 Content-Type: application/json
 
 {
-  "title": "Fix production bug",
-  "description": "Investigate memory leak",
+  "title": "Buy Groceries",
+  "description": "Bread, eggs, milk",
   "status": "PENDING",
   "due_date": "2026-06-01"
 }
