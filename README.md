@@ -119,7 +119,7 @@ Results are sorted by `due_date` ascending.
 ## Project Structure (DDD)
 
 ```
-src/main/java/com/neoflo/taskmanagement/
+src/main/java/com/kausiki/taskmanagement/
 ├── domain/
 │   ├── model/          # Task entity, TaskStatus enum
 │   └── repository/     # TaskRepository interface
