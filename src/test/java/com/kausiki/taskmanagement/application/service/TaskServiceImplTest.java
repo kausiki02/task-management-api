@@ -148,7 +148,6 @@ class TaskServiceImplTest {
     void getAllTasks_filtersAndSortsByDueDate_whenStatusProvided() {
         Task pending1 = new Task("Pending A", null, TaskStatus.PENDING, LocalDate.now().plusDays(8));
         Task pending2 = new Task("Pending B", null, TaskStatus.PENDING, LocalDate.now().plusDays(3));
-        Task done = new Task("Done", null, TaskStatus.DONE, LocalDate.now().plusDays(1));
 
         when(taskRepository.findByStatus(TaskStatus.PENDING)).thenReturn(List.of(pending1, pending2));
 
